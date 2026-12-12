@@ -17,7 +17,7 @@ If you like them, a ⭐ on this repo is appreciated. It also helps other players
 | **Layla Unplugged** | Makes the Strat's bridge pickup sound like a miked acoustic. | 8.8 → 1.3 dB |
 | **Layla Unplugged (EQ only)** | The same without the acoustic body model. | 8.8 → 1.2 dB |
 | **Layla (electric, ribbon)** | The Derek and the Dominos riff: a small tweed Champ turned all the way up, ribbon mic. | 5.7 → 2.4 dB |
-| **Layla (electric, SM57)** | The same amp with an SM57. A little brighter, and the type of mic used on the record. | 5.7 → 2.7 dB |
+| **Layla (electric, SM57)** | The same amp with an SM57, one of the mics used on the record. After EQ it sounds close to the ribbon version. | 5.7 → 2.7 dB |
 | **Foxy Lady** | Germanium fuzz into a 1966 Marshall and a small room. | 7.5 → 2.6 dB |
 | **Foxy Lady (amp as captured)** | The same chain without the EQ. | 7.5 → 4.1 dB |
 
