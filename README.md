@@ -17,7 +17,7 @@ I play them on a **Fender Squier Classic Vibe '60s Stratocaster** into a Behring
 | **Foxy Lady** | Germanium fuzz into a 1966 Marshall and a small room. | 7.5 → 2.6 dB |
 | **Foxy Lady (amp as captured)** | The same chain without the EQ. | 7.5 → 4.1 dB |
 
-The distance is the average difference in frequency balance between 80 Hz and 10 kHz, measured on my own playing with Spread off. It says nothing about feel, dynamics or the kind of distortion, so trust your ears over the number.
+The distance is the average difference in frequency balance between 80 Hz and 10 kHz, measured on my own playing (Spread on for Layla, off for the others). It says nothing about feel, dynamics or the kind of distortion, so trust your ears over the number.
 
 ## Install
 
