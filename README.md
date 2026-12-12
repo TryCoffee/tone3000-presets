@@ -29,7 +29,7 @@ They show up in the preset list. A file with the same name as one of your own pr
 
 ### Foxy Lady downloads two captures
 
-These two captures are other people's work, and their licence doesn't allow re-uploading them. The preset only points to them, and the app should download them from TONE3000 with your account:
+These two captures are other people's work, and their licence doesn't allow re-uploading them. The preset only points to them, and the app downloads them from TONE3000 with your account:
 
 - [ThroBak Fuzz Haze](https://www.tone3000.com/tones/throbak-fuzz-haze-complete-gain-sweep-14-captures-pre-gain-on-off-calibrated-114690) by virgilkane, model `Fuzz Haze_Fz Max`
 - [Marshall JTM 45/100 Super 100 Amplifier 1966](https://www.tone3000.com/tones/marshall-jtm-45100-super-100-amplifier-1966-56237) by AmalgamAudio, model `MRSH SA100 I Edge BAL CAB`
