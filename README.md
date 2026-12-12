@@ -6,6 +6,8 @@ I couldn't find many ready-made presets for it, so I'm sharing the ones made for
 
 I play them on a **Fender Squier Classic Vibe '60s Stratocaster** into a Behringer UMC202HD. On another guitar, expect to adjust them.
 
+If you like them, a ⭐ on this repo is appreciated. It also helps other players find them.
+
 ## Presets
 
 | Preset | What it is | Distance from the record: dry guitar → preset |
